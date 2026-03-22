@@ -1,0 +1,56 @@
+[2026-03-22T18:39:10.621] [DEBUG] cpptips - root path c:\Users\Admin\note-manager
+[2026-03-22T18:39:10.642] [DEBUG] cpptips - userconfig {"needLoadLinkDir":[],"needLoadDir":[],"ignorDir":[],"ignoreFileAndDir":["^[.~]{1,1}[.]{1,128}$","^.*_tools_pb\\.(cpp|h)$","^.*testimpl_pb\\.(cpp|h)$","^.*\\.pb\\.(cc|h)$","^(sk_|sm_)[a-z0-9_.]{1,128}$","^mm3rd$","^lib32$","^lib64$","^lib64_debug$","^lib64_release$","^lib32_debug$","^lib32_release$","^debug$","^release$","^win32$","^bin$","^\\.svn$","^\\.git$","^\\.vscode$","^build64_fastbuild$"],"updateCheckIntervalTime":600000000,"defaultbuildscript":"function GetBuildCommands(hander, dirname, isCommd = true){\n\tlet commids = {\n\t\t'make':'make clean; make -j 8;mv a.out /tmp/;'\n\t};\n\thander.CallBack(0, commids, dirname);\n}","updateCheckUrl":"http://9.134.38.144:8888","buildParams":""}
+[2026-03-22T18:39:10.642] [INFO] cpptips - config: {
+  basedir: 'c:/Users/Admin/note-manager/',
+  dbpath: 'c:/Users/Admin/note-manager//.vscode/db/cpptips.db',
+  showsql: 0,
+  extpath: 'c:\\Users\\Admin\\.vscode\\extensions\\widyhu.cpptips-0.4.14',
+  userConfig: {
+    needLoadLinkDir: [],
+    needLoadDir: [],
+    ignorDir: [],
+    ignoreFileAndDir: [
+      '^[.~]{1,1}[.]{1,128}$',
+      '^.*_tools_pb\\.(cpp|h)$',
+      '^.*testimpl_pb\\.(cpp|h)$',
+      '^.*\\.pb\\.(cc|h)$',
+      '^(sk_|sm_)[a-z0-9_.]{1,128}$',
+      '^mm3rd$',
+      '^lib32$',
+      '^lib64$',
+      '^lib64_debug$',
+      '^lib64_release$',
+      '^lib32_debug$',
+      '^lib32_release$',
+      '^debug$',
+      '^release$',
+      '^win32$',
+      '^bin$',
+      '^\\.svn$',
+      '^\\.git$',
+      '^\\.vscode$',
+      '^build64_fastbuild$'
+    ],
+    updateCheckIntervalTime: 600000000,
+    defaultbuildscript: 'function GetBuildCommands(hander, dirname, isCommd = true){\n' +
+      '\tlet commids = {\n' +
+      "\t\t'make':'make clean; make -j 8;mv a.out /tmp/;'\n" +
+      '\t};\n' +
+      '\thander.CallBack(0, commids, dirname);\n' +
+      '}',
+    updateCheckUrl: 'http://9.134.38.144:8888',
+    buildParams: ''
+  }
+}
+[2026-03-22T18:39:10.643] [INFO] cpptips - db path! c:/Users/Admin/note-manager//.vscode/db/cpptips.db c:/Users/Admin/note-manager//.vscode/db
+[2026-03-22T18:39:10.644] [INFO] cpptips - KeyWordStore in constructor
+[2026-03-22T18:39:10.644] [INFO] cpptips - databasepath: c:/Users/Admin/note-manager//.vscode/db/cpptips.db
+[2026-03-22T18:39:10.646] [ERROR] cpptips - not find t_keyword, create table now
+[2026-03-22T18:39:10.742] [INFO] cpptips - FileIndexStore in constructor
+[2026-03-22T18:39:10.748] [ERROR] cpptips - not find t_fileindex, create table now
+[2026-03-22T18:39:10.751] [DEBUG] cpptips - create trigger. on delete
+[2026-03-22T18:39:10.751] [INFO] cpptips - begin _initSystemIncludeIndex!
+[2026-03-22T18:39:27.003] [INFO] cpptips - begin _reloadAllIncludeFile!
+[2026-03-22T18:39:27.110] [DEBUG] cpptips - _reloadAllIncludeFile {"msg_type":0,"data":{"basepath":"c:/Users/Admin/note-manager/","dbpath":"c:/Users/Admin/note-manager//.vscode/db/cpptips.db","userConfig":{"needLoadLinkDir":[],"needLoadDir":[],"ignorDir":[],"ignoreFileAndDir":["^[.~]{1,1}[.]{1,128}$","^.*_tools_pb\\.(cpp|h)$","^.*testimpl_pb\\.(cpp|h)$","^.*\\.pb\\.(cc|h)$","^(sk_|sm_)[a-z0-9_.]{1,128}$","^mm3rd$","^lib32$","^lib64$","^lib64_debug$","^lib64_release$","^lib32_debug$","^lib32_release$","^debug$","^release$","^win32$","^bin$","^\\.svn$","^\\.git$","^\\.vscode$","^build64_fastbuild$"],"updateCheckIntervalTime":600000000,"defaultbuildscript":"function GetBuildCommands(hander, dirname, isCommd = true){\n\tlet commids = {\n\t\t'make':'make clean; make -j 8;mv a.out /tmp/;'\n\t};\n\thander.CallBack(0, commids, dirname);\n}","updateCheckUrl":"http://9.134.38.144:8888","buildParams":""}}}
+[2026-03-22T18:40:49.544] [INFO] cpptips - Set {}
+[2026-03-22T19:08:01.426] [DEBUG] cpptips - on onShutdown

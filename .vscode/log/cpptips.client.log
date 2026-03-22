@@ -1,0 +1,115 @@
+[2026-03-22T18:39:10.937] [DEBUG] cpptips - needLoadDir: []
+[2026-03-22T18:39:10.938] [DEBUG] cpptips - needLoadLinkDir: []
+[2026-03-22T18:39:10.992] [DEBUG] cpptips - 回调消息： [
+  {
+    text: 'media',
+    data: '0',
+    state: { opened: false, checked: true },
+    children: []
+  },
+  {
+    text: 'node_modules',
+    data: '0',
+    state: { opened: false, checked: true },
+    children: [
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object], [Object], [Object],
+      [Object], [Object], [Object], [Object],
+      ... 75 more items
+    ]
+  },
+  {
+    text: 'out',
+    data: '0',
+    state: { opened: false, checked: true },
+    children: [ [Object], [Object], [Object] ]
+  },
+  {
+    text: 'src',
+    data: '0',
+    state: { opened: false, checked: true },
+    children: [ [Object], [Object], [Object] ]
+  }
+]
+[2026-03-22T18:39:10.995] [DEBUG] cpptips - {
+  needLoadLinkDir: [],
+  needLoadDir: [],
+  ignorDir: [],
+  ignoreFileAndDir: [
+    '^[.~]{1,1}[.]{1,128}$',
+    '^.*_tools_pb\\.(cpp|h)$',
+    '^.*testimpl_pb\\.(cpp|h)$',
+    '^.*\\.pb\\.(cc|h)$',
+    '^(sk_|sm_)[a-z0-9_.]{1,128}$',
+    '^mm3rd$',
+    '^lib32$',
+    '^lib64$',
+    '^lib64_debug$',
+    '^lib64_release$',
+    '^lib32_debug$',
+    '^lib32_release$',
+    '^debug$',
+    '^release$',
+    '^win32$',
+    '^bin$',
+    '^\\.svn$',
+    '^\\.git$',
+    '^\\.vscode$',
+    '^build64_fastbuild$'
+  ],
+  updateCheckIntervalTime: 600000000,
+  defaultbuildscript: 'function GetBuildCommands(hander, dirname, isCommd = true){\n' +
+    '\tlet commids = {\n' +
+    "\t\t'make':'make clean; make -j 8;mv a.out /tmp/;'\n" +
+    '\t};\n' +
+    '\thander.CallBack(0, commids, dirname);\n' +
+    '}',
+  updateCheckUrl: 'http://9.134.38.144:8888',
+  buildParams: ''
+}
+[2026-03-22T18:39:10.995] [DEBUG] cpptips - 回调消息： [
+  '^[.~]{1,1}[.]{1,128}$',
+  '^.*_tools_pb\\.(cpp|h)$',
+  '^.*testimpl_pb\\.(cpp|h)$',
+  '^.*\\.pb\\.(cc|h)$',
+  '^(sk_|sm_)[a-z0-9_.]{1,128}$',
+  '^mm3rd$',
+  '^lib32$',
+  '^lib64$',
+  '^lib64_debug$',
+  '^lib64_release$',
+  '^lib32_debug$',
+  '^lib32_release$',
+  '^debug$',
+  '^release$',
+  '^win32$',
+  '^bin$',
+  '^\\.svn$',
+  '^\\.git$',
+  '^\\.vscode$',
+  '^build64_fastbuild$'
+]
+[2026-03-22T18:39:23.659] [DEBUG] cpptips - el {
+  scheme: 'file',
+  authority: '',
+  path: '/c:/Users/Admin/note-manager/src/commands/addFile.ts',
+  query: '',
+  fragment: '',
+  _formatted: 'file:///c%3A/Users/Admin/note-manager/src/commands/addFile.ts',
+  _fsPath: null
+}
+[2026-03-22T18:39:23.659] [DEBUG] cpptips - addFile.ts

@@ -1,0 +1,161 @@
+{
+  "name": "note-manager",
+  "displayName": "Note Manager",
+  "description": "个人便条管理工具，支持便条创建、标签管理、文件关联和状态跟踪",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "note-manager.createNote",
+        "title": "创建便条",
+        "category": "Note Manager"
+      },
+      {
+        "command": "note-manager.searchNotes",
+        "title": "搜索便条",
+        "category": "Note Manager"
+      },
+      {
+        "command": "note-manager.deleteNote",
+        "title": "删除便条",
+        "category": "Note Manager"
+      },
+      {
+        "command": "note-manager.updateStatus",
+        "title": "更新状态",
+        "category": "Note Manager"
+      },
+      {
+        "command": "note-manager.cycleNoteStatus",
+        "title": "切换状态",
+        "category": "Note Manager"
+      },
+      {
+        "command": "note-manager.addFile",
+        "title": "关联文件",
+        "category": "Note Manager"
+      },
+      {
+        "command": "note-manager.removeFile",
+        "title": "移除关联文件",
+        "category": "Note Manager"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "note-manager",
+          "title": "Note Manager",
+          "icon": "media/image.png"
+        }
+      ]
+    },
+    "views": {
+      "note-manager": [
+        {
+          "id": "noteManagerView",
+          "name": "我的便条",
+          "icon": "media/image.png"
+        }
+      ]
+    },
+    "menus": {
+      "view/title": [
+        {
+          "command": "note-manager.createNote",
+          "when": "view == noteManagerView",
+          "group": "navigation",
+          "icon": "$(add)"
+        },
+        {
+          "command": "note-manager.searchNotes",
+          "when": "view == noteManagerView",
+          "group": "navigation",
+          "icon": "$(search)"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "note-manager.cycleNoteStatus",
+          "when": "view == noteManagerView && viewItem == note",
+          "group": "inline",
+          "icon": "$(sync)"
+        },
+        {
+          "command": "note-manager.addFile",
+          "when": "view == noteManagerView && viewItem == note",
+          "group": "inline",
+          "icon": "$(link)"
+        },
+        {
+          "command": "note-manager.removeFile",
+          "when": "view == noteManagerView && viewItem == note",
+          "group": "inline",
+          "icon": "$(unlink)"
+        },
+        {
+          "command": "note-manager.deleteNote",
+          "when": "view == noteManagerView && viewItem == note",
+          "group": "inline",
+          "icon": "$(trash)"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "note-manager.createNote",
+          "when": "true"
+        },
+        {
+          "command": "note-manager.searchNotes",
+          "when": "true"
+        },
+        {
+          "command": "note-manager.cycleNoteStatus",
+          "when": "false"
+        },
+        {
+          "command": "note-manager.addFile",
+          "when": "false"
+        },
+        {
+          "command": "note-manager.removeFile",
+          "when": "false"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "note-manager.createNote",
+        "key": "ctrl+shift+n",
+        "mac": "cmd+shift+n",
+        "when": "editorTextFocus"
+      },
+      {
+        "command": "note-manager.searchNotes",
+        "key": "ctrl+shift+f",
+        "mac": "cmd+shift+f",
+        "when": "editorTextFocus"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.85.0",
+    "@types/node": "20.x",
+    "typescript": "^5.3.0"
+  }
+}
